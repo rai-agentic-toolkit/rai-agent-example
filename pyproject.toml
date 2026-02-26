@@ -53,6 +53,7 @@ ignore = ["S101", "S603", "B008", "E501"]
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["S", "T20"]
 "demo.py" = ["T20"]
+"benchmarks/*" = ["T20"]
 
 # --- Bandit ---
 [tool.bandit]
@@ -69,3 +70,4 @@ files = ["src/"]
 # --- pytest ---
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
